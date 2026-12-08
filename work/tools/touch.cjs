@@ -1,0 +1,15 @@
+const {open}=require('./check.cjs')
+;(async()=>{let [b,q]=await open('standalone.html',{viewport:{width:844,height:390},hasTouch:true,isMobile:true,deviceScaleFactor:1.5})
+try{await q.goto(q.url().split('?')[0]);await q.waitForFunction(()=>window.inspectFold?.().rt>2.126)
+let c=await q.context().newCDPSession(q),touch=(type,...xy)=>c.send('Input.dispatchTouchEvent',{type,touchPoints:xy.map(([x,y],id)=>({x,y,id}))})
+await q.evaluate(()=>['pointerdown','pointerup','click','touchstart','touchend'].forEach(k=>document.addEventListener(k,e=>console.log(k+' '+e.target.tagName+' '+e.target.id+' '+inspectFold().mode),true)))
+ await touch('touchStart',[252,170]);await touch('touchMove',[277,160]);await touch('touchEnd')
+ await touch('touchStart',[350,201],[514,198]);await touch('touchMove',[303,200],[610,200]);await touch('touchEnd')
+ let ts=await q.evaluate(()=>inspectFold());console.log(ts.cuts)
+ await q.touchscreen.tap(676,172);await q.waitForTimeout(814)
+ await touch('touchStart',[257,128]);await touch('touchMove',[262,189]);await touch('touchEnd')
+
+console.log(await q.evaluate(()=>inspectFold()));await q.screenshot({path:'review/phone.jpg',quality:95})
+await q.locator('#back').tap()
+for(let i=0;i<6;i++){await q.waitForTimeout(265);console.log(await q.evaluate(()=>{let a=inspectFold();return [a.mode,a.rt,a.elapsed]}))}
+}finally{await b.close()}})()

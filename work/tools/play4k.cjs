@@ -1,0 +1,6 @@
+const {chromium}=require('playwright-core'),{args}=require('./check.cjs'),{pathToFileURL}=require('url'),fs=require('fs'),path=require('path')
+;(async()=>{let b=await chromium.launch({channel:'msedge',headless:true,args})
+try{let p=await b.newPage({viewport:{width:1920,height:1080}})
+await p.goto(pathToFileURL(path.resolve('../outputs/FOURFOLD-2160p60.mp4')).href,{waitUntil:'domcontentloaded'})
+let r=await p.evaluate(async()=>{let v=document.querySelector('video');v.muted=true;v.playbackRate=1;v.currentTime=0;await v.play();let t=performance.now();while(!v.ended&&performance.now()-t<68000)await new Promise(r=>setTimeout(r,140));let q=v.getVideoPlaybackQuality();return {wall:(performance.now()-t)*.001,mediaTime:v.currentTime,ended:v.ended,size:[v.videoWidth,v.videoHeight],total:q.totalVideoFrames,dropped:q.droppedVideoFrames}})
+console.log(r);fs.writeFileSync('review/play-2160-full.json',JSON.stringify(r,null,2))}finally{await b.close()}})()

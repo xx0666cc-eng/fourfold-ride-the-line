@@ -1,0 +1,3638 @@
+[
+ {
+  "time": 0.019,
+  "midi": 38,
+  "voice": "bass",
+  "power": 0.55,
+  "pan": -0.39,
+  "len": 2.43
+ },
+ {
+  "time": 0.059,
+  "midi": 45,
+  "voice": "air",
+  "power": 0.29,
+  "pan": -0.13,
+  "len": 2.43
+ },
+ {
+  "time": 0.099,
+  "midi": 66,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.13,
+  "len": 2.43
+ },
+ {
+  "time": 0.115,
+  "midi": 62,
+  "voice": "flute",
+  "power": 0.83,
+  "pan": -0.34,
+  "len": 2.3
+ },
+ {
+  "time": 0.13899999999999998,
+  "midi": 73,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.39,
+  "len": 2.43
+ },
+ {
+  "time": 0.433,
+  "midi": 83,
+  "voice": "spring",
+  "power": 0.25,
+  "pan": -0.49,
+  "len": 1.3
+ },
+ {
+  "time": 0.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.2816,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 0.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.23320000000000002,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 0.594,
+  "midi": 69,
+  "voice": "harp",
+  "power": 0.83,
+  "pan": -0.10300000000000004,
+  "len": 2.3
+ },
+ {
+  "time": 0.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1628,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 0.93,
+  "midi": 65,
+  "voice": "air",
+  "power": 0.25,
+  "pan": 0.04,
+  "len": 0.65
+ },
+ {
+  "time": 1,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.2816,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 1.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.2728,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 1.071,
+  "midi": 71,
+  "voice": "drop",
+  "power": 0.83,
+  "pan": 0.13399999999999995,
+  "len": 2.3
+ },
+ {
+  "time": 1.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1628,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 1.257,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.1276,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 1.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.2816,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 1.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.23320000000000002,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 1.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1628,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 1.79,
+  "midi": 74,
+  "voice": "bell",
+  "power": 0.55,
+  "pan": 0.37099999999999994,
+  "len": 2.3
+ },
+ {
+  "time": 2,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.2816,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 2.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.2728,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 2.019,
+  "midi": 35,
+  "voice": "bass",
+  "power": 0.55,
+  "pan": -0.39,
+  "len": 2.43
+ },
+ {
+  "time": 2.059,
+  "midi": 42,
+  "voice": "air",
+  "power": 0.29,
+  "pan": -0.13,
+  "len": 2.43
+ },
+ {
+  "time": 2.099,
+  "midi": 62,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.13,
+  "len": 2.43
+ },
+ {
+  "time": 2.1390000000000002,
+  "midi": 69,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.39,
+  "len": 2.43
+ },
+ {
+  "time": 2.16,
+  "midi": 50,
+  "voice": "key",
+  "power": 0.41,
+  "pan": 0,
+  "len": 1.08
+ },
+ {
+  "time": 2.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1628,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 2.3770000000000002,
+  "midi": 57,
+  "voice": "harp",
+  "power": 0.41,
+  "pan": 0.23561187574621104,
+  "len": 1.08
+ },
+ {
+  "time": 2.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.2816,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 2.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.23320000000000002,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 2.5940000000000003,
+  "midi": 62,
+  "voice": "key",
+  "power": 0.41,
+  "pan": 0.2546032795111909,
+  "len": 1.08
+ },
+ {
+  "time": 2.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1628,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 2.811,
+  "midi": 66,
+  "voice": "harp",
+  "power": 0.41,
+  "pan": 0.03951360225676282,
+  "len": 1.08
+ },
+ {
+  "time": 3,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.2816,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 3.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.2728,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 3.028,
+  "midi": 69,
+  "voice": "key",
+  "power": 0.41,
+  "pan": -0.21190469868621992,
+  "len": 1.08
+ },
+ {
+  "time": 3.245,
+  "midi": 66,
+  "voice": "harp",
+  "power": 0.41,
+  "pan": -0.2684987969056788,
+  "len": 1.08
+ },
+ {
+  "time": 3.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1628,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 3.257,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.1276,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 3.462,
+  "midi": 64,
+  "voice": "key",
+  "power": 0.41,
+  "pan": -0.07823633949569925,
+  "len": 1.08
+ },
+ {
+  "time": 3.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.2816,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 3.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.23320000000000002,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 3.6790000000000003,
+  "midi": 57,
+  "voice": "harp",
+  "power": 0.41,
+  "pan": 0.18395624764126095,
+  "len": 1.08
+ },
+ {
+  "time": 3.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1628,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 4,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3264,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 4.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.3162,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 4.019,
+  "midi": 31,
+  "voice": "bass",
+  "power": 0.55,
+  "pan": -0.39,
+  "len": 2.43
+ },
+ {
+  "time": 4.059,
+  "midi": 38,
+  "voice": "air",
+  "power": 0.29,
+  "pan": -0.13,
+  "len": 2.43
+ },
+ {
+  "time": 4.06,
+  "midi": 62,
+  "voice": "flute",
+  "power": 0.73,
+  "pan": -0.24,
+  "len": 1.245
+ },
+ {
+  "time": 4.099,
+  "midi": 59,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.13,
+  "len": 2.43
+ },
+ {
+  "time": 4.139,
+  "midi": 66,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.39,
+  "len": 2.43
+ },
+ {
+  "time": 4.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1887,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 4.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3264,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 4.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.27030000000000004,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 4.53,
+  "midi": 69,
+  "voice": "flute",
+  "power": 0.73,
+  "pan": -0.24,
+  "len": 1.245
+ },
+ {
+  "time": 4.64,
+  "midi": 35,
+  "voice": "brush",
+  "power": 0.47,
+  "pan": -0.22,
+  "len": 0.92
+ },
+ {
+  "time": 4.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1887,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3264,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 5.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.3162,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 5.04,
+  "midi": 71,
+  "voice": "flute",
+  "power": 0.73,
+  "pan": -0.24,
+  "len": 1.245
+ },
+ {
+  "time": 5.187,
+  "midi": 74,
+  "voice": "drop",
+  "power": 0.44,
+  "pan": 0.28,
+  "len": 1.3
+ },
+ {
+  "time": 5.199,
+  "midi": 50,
+  "voice": "bass",
+  "power": 0.34,
+  "pan": 0.07,
+  "len": 0.75
+ },
+ {
+  "time": 5.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1887,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 5.257,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.1479,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 5.281,
+  "midi": 50,
+  "voice": "brush",
+  "power": 0.77,
+  "pan": 0.41,
+  "len": 1.47
+ },
+ {
+  "time": 5.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3264,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 5.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.27030000000000004,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 5.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1887,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 5.89,
+  "midi": 74,
+  "voice": "flute",
+  "power": 0.91,
+  "pan": -0.24,
+  "len": 1.245
+ },
+ {
+  "time": 6,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3264,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 6.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.3162,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 6.019,
+  "midi": 33,
+  "voice": "bass",
+  "power": 0.55,
+  "pan": -0.39,
+  "len": 2.43
+ },
+ {
+  "time": 6.059,
+  "midi": 40,
+  "voice": "air",
+  "power": 0.29,
+  "pan": -0.13,
+  "len": 2.43
+ },
+ {
+  "time": 6.099,
+  "midi": 62,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.13,
+  "len": 2.43
+ },
+ {
+  "time": 6.139,
+  "midi": 68,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.39,
+  "len": 2.43
+ },
+ {
+  "time": 6.23,
+  "midi": 42,
+  "voice": "brush",
+  "power": 0.55,
+  "pan": -0.24,
+  "len": 1.27
+ },
+ {
+  "time": 6.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1887,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 6.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3264,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 6.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.27030000000000004,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 6.57,
+  "midi": 48,
+  "voice": "tick",
+  "power": 0.34,
+  "pan": 0.58,
+  "len": 0.097
+ },
+ {
+  "time": 6.662,
+  "midi": 55,
+  "voice": "tick",
+  "power": 0.34,
+  "pan": 0.52,
+  "len": 0.097
+ },
+ {
+  "time": 6.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1887,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 6.7540000000000004,
+  "midi": 62,
+  "voice": "tick",
+  "power": 0.34,
+  "pan": 0.45999999999999996,
+  "len": 0.097
+ },
+ {
+  "time": 6.83,
+  "midi": 76,
+  "voice": "flute",
+  "power": 0.73,
+  "pan": -0.24,
+  "len": 1.245
+ },
+ {
+  "time": 6.846,
+  "midi": 48,
+  "voice": "tick",
+  "power": 0.34,
+  "pan": 0.39999999999999997,
+  "len": 0.097
+ },
+ {
+  "time": 6.938000000000001,
+  "midi": 55,
+  "voice": "tick",
+  "power": 0.34,
+  "pan": 0.33999999999999997,
+  "len": 0.097
+ },
+ {
+  "time": 7,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3264,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 7.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.3162,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 7.03,
+  "midi": 62,
+  "voice": "tick",
+  "power": 0.34,
+  "pan": 0.27999999999999997,
+  "len": 0.097
+ },
+ {
+  "time": 7.122,
+  "midi": 48,
+  "voice": "tick",
+  "power": 0.34,
+  "pan": 0.21999999999999997,
+  "len": 0.097
+ },
+ {
+  "time": 7.199,
+  "midi": 52,
+  "voice": "bass",
+  "power": 0.34,
+  "pan": 0.07,
+  "len": 0.75
+ },
+ {
+  "time": 7.214,
+  "midi": 55,
+  "voice": "tick",
+  "power": 0.34,
+  "pan": 0.15999999999999998,
+  "len": 0.097
+ },
+ {
+  "time": 7.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1887,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 7.257,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.1479,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 7.306,
+  "midi": 62,
+  "voice": "tick",
+  "power": 0.34,
+  "pan": 0.09999999999999998,
+  "len": 0.097
+ },
+ {
+  "time": 7.398000000000001,
+  "midi": 48,
+  "voice": "tick",
+  "power": 0.34,
+  "pan": 0.039999999999999925,
+  "len": 0.097
+ },
+ {
+  "time": 7.4,
+  "midi": 74,
+  "voice": "flute",
+  "power": 0.73,
+  "pan": -0.24,
+  "len": 1.245
+ },
+ {
+  "time": 7.49,
+  "midi": 55,
+  "voice": "tick",
+  "power": 0.34,
+  "pan": -0.020000000000000018,
+  "len": 0.097
+ },
+ {
+  "time": 7.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3264,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 7.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.27030000000000004,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 7.582000000000001,
+  "midi": 62,
+  "voice": "tick",
+  "power": 0.34,
+  "pan": -0.07999999999999996,
+  "len": 0.097
+ },
+ {
+  "time": 7.674,
+  "midi": 48,
+  "voice": "tick",
+  "power": 0.34,
+  "pan": -0.14,
+  "len": 0.097
+ },
+ {
+  "time": 7.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1887,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 7.78,
+  "midi": 69,
+  "voice": "flute",
+  "power": 0.73,
+  "pan": -0.24,
+  "len": 1.245
+ },
+ {
+  "time": 8,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3264,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 8.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.3162,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 8.019,
+  "midi": 38,
+  "voice": "bass",
+  "power": 0.55,
+  "pan": -0.39,
+  "len": 2.43
+ },
+ {
+  "time": 8.059,
+  "midi": 45,
+  "voice": "air",
+  "power": 0.29,
+  "pan": -0.13,
+  "len": 2.43
+ },
+ {
+  "time": 8.099,
+  "midi": 66,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.13,
+  "len": 2.43
+ },
+ {
+  "time": 8.139,
+  "midi": 71,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.39,
+  "len": 2.43
+ },
+ {
+  "time": 8.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1887,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 8.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3264,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 8.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.27030000000000004,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 8.5,
+  "midi": 66,
+  "voice": "flute",
+  "power": 0.91,
+  "pan": -0.24,
+  "len": 1.245
+ },
+ {
+  "time": 8.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1887,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 9,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3264,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 9.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.3162,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 9.07,
+  "midi": 64,
+  "voice": "flute",
+  "power": 0.73,
+  "pan": -0.24,
+  "len": 1.245
+ },
+ {
+  "time": 9.199,
+  "midi": 57,
+  "voice": "bass",
+  "power": 0.34,
+  "pan": 0.07,
+  "len": 0.75
+ },
+ {
+  "time": 9.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1887,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 9.257,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.1479,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 9.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3264,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 9.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.27030000000000004,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 9.56,
+  "midi": 62,
+  "voice": "flute",
+  "power": 0.73,
+  "pan": -0.24,
+  "len": 1.245
+ },
+ {
+  "time": 9.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1887,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 10,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.5824,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 10,
+  "midi": 50,
+  "voice": "spring",
+  "power": 0.78,
+  "pan": 0,
+  "len": 1.04
+ },
+ {
+  "time": 10.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.5642,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 10.019,
+  "midi": 35,
+  "voice": "bass",
+  "power": 0.55,
+  "pan": -0.39,
+  "len": 2.43
+ },
+ {
+  "time": 10.059,
+  "midi": 42,
+  "voice": "air",
+  "power": 0.29,
+  "pan": -0.13,
+  "len": 2.43
+ },
+ {
+  "time": 10.076,
+  "midi": 38,
+  "voice": "tick",
+  "power": 0.4,
+  "pan": -0.19,
+  "len": 0.093
+ },
+ {
+  "time": 10.099,
+  "midi": 62,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.13,
+  "len": 2.43
+ },
+ {
+  "time": 10.139,
+  "midi": 69,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.39,
+  "len": 2.43
+ },
+ {
+  "time": 10.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3367,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 10.25,
+  "midi": 62,
+  "voice": "key",
+  "power": 0.53,
+  "pan": 0.3293631340402102,
+  "len": 1.04
+ },
+ {
+  "time": 10.326,
+  "midi": 50,
+  "voice": "tick",
+  "power": 0.4,
+  "pan": -0.19,
+  "len": 0.093
+ },
+ {
+  "time": 10.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.5824,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 10.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.48230000000000006,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 10.5,
+  "midi": 69,
+  "voice": "key",
+  "power": 0.53,
+  "pan": 0.1634796890961404,
+  "len": 1.04
+ },
+ {
+  "time": 10.576,
+  "midi": 57,
+  "voice": "tick",
+  "power": 0.4,
+  "pan": -0.19,
+  "len": 0.093
+ },
+ {
+  "time": 10.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3367,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 10.75,
+  "midi": 71,
+  "voice": "key",
+  "power": 0.53,
+  "pan": -0.24821984268536185,
+  "len": 1.04
+ },
+ {
+  "time": 10.826,
+  "midi": 59,
+  "voice": "tick",
+  "power": 0.4,
+  "pan": -0.19,
+  "len": 0.093
+ },
+ {
+  "time": 11,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.5824,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 11,
+  "midi": 74,
+  "voice": "spring",
+  "power": 0.78,
+  "pan": -0.28668383223118166,
+  "len": 1.04
+ },
+ {
+  "time": 11.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.5642,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 11.076,
+  "midi": 62,
+  "voice": "tick",
+  "power": 0.4,
+  "pan": -0.19,
+  "len": 0.093
+ },
+ {
+  "time": 11.199,
+  "midi": 54,
+  "voice": "bass",
+  "power": 0.34,
+  "pan": 0.07,
+  "len": 0.75
+ },
+ {
+  "time": 11.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3367,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 11.25,
+  "midi": 71,
+  "voice": "key",
+  "power": 0.53,
+  "pan": 0.10592406359454876,
+  "len": 1.04
+ },
+ {
+  "time": 11.257,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.26389999999999997,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 11.326,
+  "midi": 59,
+  "voice": "tick",
+  "power": 0.4,
+  "pan": -0.19,
+  "len": 0.093
+ },
+ {
+  "time": 11.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.5824,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 11.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.48230000000000006,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 11.5,
+  "midi": 69,
+  "voice": "key",
+  "power": 0.53,
+  "pan": 0.3392593368780453,
+  "len": 1.04
+ },
+ {
+  "time": 11.576,
+  "midi": 57,
+  "voice": "tick",
+  "power": 0.4,
+  "pan": -0.19,
+  "len": 0.093
+ },
+ {
+  "time": 11.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3367,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 11.75,
+  "midi": 66,
+  "voice": "key",
+  "power": 0.53,
+  "pan": 0.06246761471943822,
+  "len": 1.04
+ },
+ {
+  "time": 11.826,
+  "midi": 54,
+  "voice": "tick",
+  "power": 0.4,
+  "pan": -0.19,
+  "len": 0.093
+ },
+ {
+  "time": 12,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.5824,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 12,
+  "midi": 47,
+  "voice": "spring",
+  "power": 0.78,
+  "pan": -0.3082534798847593,
+  "len": 1.04
+ },
+ {
+  "time": 12.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.5642,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 12.019,
+  "midi": 31,
+  "voice": "bass",
+  "power": 0.55,
+  "pan": -0.39,
+  "len": 2.43
+ },
+ {
+  "time": 12.059,
+  "midi": 38,
+  "voice": "air",
+  "power": 0.29,
+  "pan": -0.13,
+  "len": 2.43
+ },
+ {
+  "time": 12.076,
+  "midi": 35,
+  "voice": "tick",
+  "power": 0.4,
+  "pan": -0.19,
+  "len": 0.093
+ },
+ {
+  "time": 12.099,
+  "midi": 59,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.13,
+  "len": 2.43
+ },
+ {
+  "time": 12.139,
+  "midi": 69,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.39,
+  "len": 2.43
+ },
+ {
+  "time": 12.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3367,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 12.25,
+  "midi": 59,
+  "voice": "key",
+  "power": 0.53,
+  "pan": -0.21546950790706965,
+  "len": 1.04
+ },
+ {
+  "time": 12.326,
+  "midi": 47,
+  "voice": "tick",
+  "power": 0.4,
+  "pan": -0.19,
+  "len": 0.093
+ },
+ {
+  "time": 12.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.5824,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 12.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.48230000000000006,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 12.5,
+  "midi": 66,
+  "voice": "key",
+  "power": 0.53,
+  "pan": 0.20130499500045634,
+  "len": 1.04
+ },
+ {
+  "time": 12.576,
+  "midi": 54,
+  "voice": "tick",
+  "power": 0.4,
+  "pan": -0.19,
+  "len": 0.093
+ },
+ {
+  "time": 12.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3367,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 12.75,
+  "midi": 69,
+  "voice": "key",
+  "power": 0.53,
+  "pan": 0.3153874240153034,
+  "len": 1.04
+ },
+ {
+  "time": 12.826,
+  "midi": 57,
+  "voice": "tick",
+  "power": 0.4,
+  "pan": -0.19,
+  "len": 0.093
+ },
+ {
+  "time": 13,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.5824,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 13,
+  "midi": 71,
+  "voice": "spring",
+  "power": 0.78,
+  "pan": -0.04476216219950313,
+  "len": 1.04
+ },
+ {
+  "time": 13.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.5642,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 13.076,
+  "midi": 59,
+  "voice": "tick",
+  "power": 0.4,
+  "pan": -0.19,
+  "len": 0.093
+ },
+ {
+  "time": 13.09,
+  "midi": 55,
+  "voice": "spring",
+  "power": 0.21,
+  "pan": -0.64,
+  "len": 0.73
+ },
+ {
+  "time": 13.186,
+  "midi": 56,
+  "voice": "spring",
+  "power": 0.21,
+  "pan": -0.553,
+  "len": 0.73
+ },
+ {
+  "time": 13.199,
+  "midi": 50,
+  "voice": "bass",
+  "power": 0.34,
+  "pan": 0.07,
+  "len": 0.75
+ },
+ {
+  "time": 13.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3367,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 13.25,
+  "midi": 74,
+  "voice": "key",
+  "power": 0.53,
+  "pan": -0.3376051636569005,
+  "len": 1.04
+ },
+ {
+  "time": 13.257,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.26389999999999997,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 13.282,
+  "midi": 57,
+  "voice": "spring",
+  "power": 0.21,
+  "pan": -0.466,
+  "len": 0.73
+ },
+ {
+  "time": 13.326,
+  "midi": 62,
+  "voice": "tick",
+  "power": 0.4,
+  "pan": -0.19,
+  "len": 0.093
+ },
+ {
+  "time": 13.378,
+  "midi": 58,
+  "voice": "spring",
+  "power": 0.21,
+  "pan": -0.379,
+  "len": 0.73
+ },
+ {
+  "time": 13.474,
+  "midi": 59,
+  "voice": "spring",
+  "power": 0.21,
+  "pan": -0.29200000000000004,
+  "len": 0.73
+ },
+ {
+  "time": 13.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.5824,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 13.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.48230000000000006,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 13.5,
+  "midi": 78,
+  "voice": "key",
+  "power": 0.53,
+  "pan": -0.12280846574194584,
+  "len": 1.04
+ },
+ {
+  "time": 13.57,
+  "midi": 60,
+  "voice": "spring",
+  "power": 0.21,
+  "pan": -0.20500000000000007,
+  "len": 0.73
+ },
+ {
+  "time": 13.576,
+  "midi": 66,
+  "voice": "tick",
+  "power": 0.4,
+  "pan": -0.19,
+  "len": 0.093
+ },
+ {
+  "time": 13.666,
+  "midi": 61,
+  "voice": "spring",
+  "power": 0.21,
+  "pan": -0.118,
+  "len": 0.73
+ },
+ {
+  "time": 13.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3367,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 13.75,
+  "midi": 76,
+  "voice": "key",
+  "power": 0.53,
+  "pan": 0.27664907075241585,
+  "len": 1.04
+ },
+ {
+  "time": 13.762,
+  "midi": 62,
+  "voice": "spring",
+  "power": 0.21,
+  "pan": -0.031000000000000028,
+  "len": 0.73
+ },
+ {
+  "time": 13.826,
+  "midi": 64,
+  "voice": "tick",
+  "power": 0.4,
+  "pan": -0.19,
+  "len": 0.093
+ },
+ {
+  "time": 13.858,
+  "midi": 63,
+  "voice": "spring",
+  "power": 0.21,
+  "pan": 0.05599999999999994,
+  "len": 0.73
+ },
+ {
+  "time": 13.954,
+  "midi": 64,
+  "voice": "spring",
+  "power": 0.21,
+  "pan": 0.1429999999999999,
+  "len": 0.73
+ },
+ {
+  "time": 14,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.5824,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 14,
+  "midi": 55,
+  "voice": "spring",
+  "power": 0.78,
+  "pan": 0.2601234819083259,
+  "len": 1.04
+ },
+ {
+  "time": 14.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.5642,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 14.019,
+  "midi": 33,
+  "voice": "bass",
+  "power": 0.55,
+  "pan": -0.39,
+  "len": 2.43
+ },
+ {
+  "time": 14.05,
+  "midi": 65,
+  "voice": "spring",
+  "power": 0.21,
+  "pan": 0.22999999999999987,
+  "len": 0.73
+ },
+ {
+  "time": 14.059,
+  "midi": 40,
+  "voice": "air",
+  "power": 0.29,
+  "pan": -0.13,
+  "len": 2.43
+ },
+ {
+  "time": 14.076,
+  "midi": 43,
+  "voice": "tick",
+  "power": 0.4,
+  "pan": -0.19,
+  "len": 0.093
+ },
+ {
+  "time": 14.099,
+  "midi": 61,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.13,
+  "len": 2.43
+ },
+ {
+  "time": 14.139,
+  "midi": 68,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.39,
+  "len": 2.43
+ },
+ {
+  "time": 14.146,
+  "midi": 66,
+  "voice": "spring",
+  "power": 0.21,
+  "pan": 0.31699999999999995,
+  "len": 0.73
+ },
+ {
+  "time": 14.242,
+  "midi": 67,
+  "voice": "spring",
+  "power": 0.21,
+  "pan": 0.404,
+  "len": 0.73
+ },
+ {
+  "time": 14.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3367,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 14.25,
+  "midi": 62,
+  "voice": "key",
+  "power": 0.53,
+  "pan": -0.14753654553644271,
+  "len": 1.04
+ },
+ {
+  "time": 14.326,
+  "midi": 50,
+  "voice": "tick",
+  "power": 0.4,
+  "pan": -0.19,
+  "len": 0.093
+ },
+ {
+  "time": 14.338,
+  "midi": 68,
+  "voice": "spring",
+  "power": 0.21,
+  "pan": 0.491,
+  "len": 0.73
+ },
+ {
+  "time": 14.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.5824,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 14.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.48230000000000006,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 14.5,
+  "midi": 66,
+  "voice": "key",
+  "power": 0.53,
+  "pan": -0.3333533795558009,
+  "len": 1.04
+ },
+ {
+  "time": 14.576,
+  "midi": 54,
+  "voice": "tick",
+  "power": 0.4,
+  "pan": -0.19,
+  "len": 0.093
+ },
+ {
+  "time": 14.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3367,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 14.75,
+  "midi": 71,
+  "voice": "key",
+  "power": 0.53,
+  "pan": -0.0179237055257687,
+  "len": 1.04
+ },
+ {
+  "time": 14.826,
+  "midi": 59,
+  "voice": "tick",
+  "power": 0.4,
+  "pan": -0.19,
+  "len": 0.093
+ },
+ {
+  "time": 15,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.5824,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 15,
+  "midi": 69,
+  "voice": "spring",
+  "power": 0.78,
+  "pan": 0.32445693212751736,
+  "len": 1.04
+ },
+ {
+  "time": 15.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.5642,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 15.076,
+  "midi": 57,
+  "voice": "tick",
+  "power": 0.4,
+  "pan": -0.19,
+  "len": 0.093
+ },
+ {
+  "time": 15.199,
+  "midi": 52,
+  "voice": "bass",
+  "power": 0.34,
+  "pan": 0.07,
+  "len": 0.75
+ },
+ {
+  "time": 15.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3367,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 15.25,
+  "midi": 66,
+  "voice": "key",
+  "power": 0.53,
+  "pan": 0.1789681968707484,
+  "len": 1.04
+ },
+ {
+  "time": 15.257,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.26389999999999997,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 15.326,
+  "midi": 54,
+  "voice": "tick",
+  "power": 0.4,
+  "pan": -0.19,
+  "len": 0.093
+ },
+ {
+  "time": 15.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.5824,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 15.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.48230000000000006,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 15.5,
+  "midi": 62,
+  "voice": "key",
+  "power": 0.53,
+  "pan": -0.23562590594789987,
+  "len": 1.04
+ },
+ {
+  "time": 15.576,
+  "midi": 50,
+  "voice": "tick",
+  "power": 0.4,
+  "pan": -0.19,
+  "len": 0.093
+ },
+ {
+  "time": 15.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3367,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 15.75,
+  "midi": 57,
+  "voice": "key",
+  "power": 0.53,
+  "pan": -0.2959213281299875,
+  "len": 1.04
+ },
+ {
+  "time": 15.826,
+  "midi": 45,
+  "voice": "tick",
+  "power": 0.4,
+  "pan": -0.19,
+  "len": 0.093
+ },
+ {
+  "time": 16,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3392,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 16,
+  "midi": 38,
+  "voice": "swell",
+  "power": 0.73,
+  "pan": -0.24,
+  "len": 2.6
+ },
+ {
+  "time": 16.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.3286,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 16.019,
+  "midi": 35,
+  "voice": "bass",
+  "power": 0.55,
+  "pan": -0.39,
+  "len": 2.43
+ },
+ {
+  "time": 16.058999999999997,
+  "midi": 42,
+  "voice": "air",
+  "power": 0.29,
+  "pan": -0.13,
+  "len": 2.43
+ },
+ {
+  "time": 16.06,
+  "midi": 62,
+  "voice": "drop",
+  "power": 0.69,
+  "pan": 0,
+  "len": 1.49
+ },
+ {
+  "time": 16.098999999999997,
+  "midi": 62,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.13,
+  "len": 2.43
+ },
+ {
+  "time": 16.139,
+  "midi": 69,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.39,
+  "len": 2.43
+ },
+ {
+  "time": 16.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1961,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 16.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3392,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 16.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.28090000000000004,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 16.544999999999998,
+  "midi": 69,
+  "voice": "drop",
+  "power": 0.69,
+  "pan": 0.43574379382870954,
+  "len": 1.49
+ },
+ {
+  "time": 16.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1961,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 17,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3392,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 17.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.3286,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 17.029999999999998,
+  "midi": 71,
+  "voice": "drop",
+  "power": 0.69,
+  "pan": -0.12092285494217457,
+  "len": 1.49
+ },
+ {
+  "time": 17.198999999999998,
+  "midi": 54,
+  "voice": "bass",
+  "power": 0.34,
+  "pan": 0.07,
+  "len": 0.75
+ },
+ {
+  "time": 17.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1961,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 17.257,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.1537,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 17.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3392,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 17.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.28090000000000004,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 17.515,
+  "midi": 74,
+  "voice": "drop",
+  "power": 0.69,
+  "pan": -0.40218660482347907,
+  "len": 1.49
+ },
+ {
+  "time": 17.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1961,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 17.84,
+  "midi": 36,
+  "voice": "swell",
+  "power": 0.73,
+  "pan": -0.01999999999999999,
+  "len": 2.6
+ },
+ {
+  "time": 18,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3392,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 18,
+  "midi": 81,
+  "voice": "drop",
+  "power": 0.69,
+  "pan": 0.23253328557488953,
+  "len": 1.49
+ },
+ {
+  "time": 18.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.3286,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 18.019,
+  "midi": 31,
+  "voice": "bass",
+  "power": 0.55,
+  "pan": -0.39,
+  "len": 2.43
+ },
+ {
+  "time": 18.058999999999997,
+  "midi": 38,
+  "voice": "air",
+  "power": 0.29,
+  "pan": -0.13,
+  "len": 2.43
+ },
+ {
+  "time": 18.098999999999997,
+  "midi": 57,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.13,
+  "len": 2.43
+ },
+ {
+  "time": 18.139,
+  "midi": 66,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.39,
+  "len": 2.43
+ },
+ {
+  "time": 18.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1961,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 18.485,
+  "midi": 76,
+  "voice": "drop",
+  "power": 0.69,
+  "pan": 0.33765650902169436,
+  "len": 1.49
+ },
+ {
+  "time": 18.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3392,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 18.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.28090000000000004,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 18.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1961,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 18.97,
+  "midi": 74,
+  "voice": "drop",
+  "power": 0.69,
+  "pan": -0.32623602934078655,
+  "len": 1.49
+ },
+ {
+  "time": 19,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3392,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 19.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.3286,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 19.198999999999998,
+  "midi": 50,
+  "voice": "bass",
+  "power": 0.34,
+  "pan": 0.07,
+  "len": 0.75
+ },
+ {
+  "time": 19.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1961,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 19.257,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.1537,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 19.424,
+  "midi": 72,
+  "voice": "drop",
+  "power": 0.15,
+  "pan": 0,
+  "len": 0.64
+ },
+ {
+  "time": 19.451,
+  "midi": 79,
+  "voice": "drop",
+  "power": 0.15,
+  "pan": 0.03951360225676282,
+  "len": 0.64
+ },
+ {
+  "time": 19.455,
+  "midi": 69,
+  "voice": "drop",
+  "power": 0.69,
+  "pan": -0.2471230519499129,
+  "len": 1.49
+ },
+ {
+  "time": 19.477999999999998,
+  "midi": 86,
+  "voice": "drop",
+  "power": 0.15,
+  "pan": -0.07823633949569925,
+  "len": 0.64
+ },
+ {
+  "time": 19.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3392,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 19.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.28090000000000004,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 19.505,
+  "midi": 74,
+  "voice": "drop",
+  "power": 0.15,
+  "pan": 0.11539317586769186,
+  "len": 0.64
+ },
+ {
+  "time": 19.532,
+  "midi": 81,
+  "voice": "drop",
+  "power": 0.15,
+  "pan": -0.1502404170401218,
+  "len": 0.64
+ },
+ {
+  "time": 19.559,
+  "midi": 88,
+  "voice": "drop",
+  "power": 0.15,
+  "pan": 0.18208059524399273,
+  "len": 0.64
+ },
+ {
+  "time": 19.586,
+  "midi": 76,
+  "voice": "drop",
+  "power": 0.15,
+  "pan": -0.21027642909606933,
+  "len": 0.64
+ },
+ {
+  "time": 19.613,
+  "midi": 83,
+  "voice": "drop",
+  "power": 0.15,
+  "pan": 0.2342635787900957,
+  "len": 0.64
+ },
+ {
+  "time": 19.64,
+  "midi": 90,
+  "voice": "drop",
+  "power": 0.15,
+  "pan": -0.25356194136185467,
+  "len": 0.64
+ },
+ {
+  "time": 19.666999999999998,
+  "midi": 78,
+  "voice": "drop",
+  "power": 0.15,
+  "pan": 0.26778525995326086,
+  "len": 0.64
+ },
+ {
+  "time": 19.68,
+  "midi": 34,
+  "voice": "swell",
+  "power": 0.73,
+  "pan": 0.2,
+  "len": 2.6
+ },
+ {
+  "time": 19.694,
+  "midi": 85,
+  "voice": "drop",
+  "power": 0.15,
+  "pan": -0.2766488547460013,
+  "len": 0.64
+ },
+ {
+  "time": 19.721,
+  "midi": 73,
+  "voice": "drop",
+  "power": 0.15,
+  "pan": 0.27997532083003485,
+  "len": 0.64
+ },
+ {
+  "time": 19.748,
+  "midi": 80,
+  "voice": "drop",
+  "power": 0.15,
+  "pan": -0.27769807896407245,
+  "len": 0.64
+ },
+ {
+  "time": 19.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1961,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 19.775,
+  "midi": 87,
+  "voice": "drop",
+  "power": 0.15,
+  "pan": 0.2698627081595446,
+  "len": 0.64
+ },
+ {
+  "time": 19.802,
+  "midi": 75,
+  "voice": "drop",
+  "power": 0.15,
+  "pan": -0.25662603341637746,
+  "len": 0.64
+ },
+ {
+  "time": 19.829,
+  "midi": 82,
+  "voice": "drop",
+  "power": 0.15,
+  "pan": 0.23825298686955318,
+  "len": 0.64
+ },
+ {
+  "time": 19.855999999999998,
+  "midi": 89,
+  "voice": "drop",
+  "power": 0.15,
+  "pan": -0.21511130517062674,
+  "len": 0.64
+ },
+ {
+  "time": 19.939999999999998,
+  "midi": 66,
+  "voice": "drop",
+  "power": 0.69,
+  "pan": 0.3948149176394313,
+  "len": 1.49
+ },
+ {
+  "time": 20,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3392,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 20.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.3286,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 20.019,
+  "midi": 38,
+  "voice": "bass",
+  "power": 0.55,
+  "pan": -0.39,
+  "len": 2.43
+ },
+ {
+  "time": 20.058999999999997,
+  "midi": 45,
+  "voice": "air",
+  "power": 0.29,
+  "pan": -0.13,
+  "len": 2.43
+ },
+ {
+  "time": 20.098999999999997,
+  "midi": 64,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.13,
+  "len": 2.43
+ },
+ {
+  "time": 20.139,
+  "midi": 69,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.39,
+  "len": 2.43
+ },
+ {
+  "time": 20.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1961,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 20.424999999999997,
+  "midi": 69,
+  "voice": "drop",
+  "power": 0.69,
+  "pan": 0.1375583313712711,
+  "len": 1.49
+ },
+ {
+  "time": 20.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3392,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 20.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.28090000000000004,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 20.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1961,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 20.909999999999997,
+  "midi": 62,
+  "voice": "drop",
+  "power": 0.69,
+  "pan": -0.4329886022359231,
+  "len": 1.49
+ },
+ {
+  "time": 21,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3392,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 21.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.3286,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 21.198999999999998,
+  "midi": 57,
+  "voice": "bass",
+  "power": 0.34,
+  "pan": 0.07,
+  "len": 0.75
+ },
+ {
+  "time": 21.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1961,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 21.257,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.1537,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 21.395,
+  "midi": 59,
+  "voice": "drop",
+  "power": 0.69,
+  "pan": -0.01740006708542093,
+  "len": 1.49
+ },
+ {
+  "time": 21.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.3392,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 21.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.28090000000000004,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 21.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.1961,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 22,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.33280000000000004,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 22.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.3224,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 22.019,
+  "midi": 33,
+  "voice": "bass",
+  "power": 0.55,
+  "pan": -0.39,
+  "len": 2.43
+ },
+ {
+  "time": 22.058999999999997,
+  "midi": 40,
+  "voice": "air",
+  "power": 0.29,
+  "pan": -0.13,
+  "len": 2.43
+ },
+ {
+  "time": 22.098999999999997,
+  "midi": 61,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.13,
+  "len": 2.43
+ },
+ {
+  "time": 22.139,
+  "midi": 71,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.39,
+  "len": 2.43
+ },
+ {
+  "time": 22.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.19240000000000002,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 22.407,
+  "midi": 76,
+  "voice": "drop",
+  "power": 0.43,
+  "pan": -0.3,
+  "len": 0.8
+ },
+ {
+  "time": 22.41,
+  "i": 3,
+  "u": 0.617,
+  "power": 1,
+  "damping": 2.015,
+  "midi": 66,
+  "voice": "harp",
+  "pan": 0.11699999999999999
+ },
+ {
+  "time": 22.49,
+  "midi": 38,
+  "voice": "harp",
+  "power": 0.39,
+  "pan": -0.31,
+  "len": 1.25
+ },
+ {
+  "time": 22.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.33280000000000004,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 22.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.2756,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 22.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.19240000000000002,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 22.979999999999997,
+  "midi": 50,
+  "voice": "harp",
+  "power": 0.39,
+  "pan": -0.31,
+  "len": 1.25
+ },
+ {
+  "time": 23,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.33280000000000004,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 23.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.3224,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 23.198999999999998,
+  "midi": 52,
+  "voice": "bass",
+  "power": 0.34,
+  "pan": 0.07,
+  "len": 0.75
+ },
+ {
+  "time": 23.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.19240000000000002,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 23.25,
+  "i": 4,
+  "u": 0.33,
+  "power": 0.77,
+  "damping": 2.0700000000000003,
+  "midi": 69,
+  "voice": "harp",
+  "pan": -0.16999999999999998
+ },
+ {
+  "time": 23.257,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.1508,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 23.47,
+  "midi": 45,
+  "voice": "harp",
+  "power": 0.39,
+  "pan": -0.31,
+  "len": 1.25
+ },
+ {
+  "time": 23.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.33280000000000004,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 23.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.2756,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 23.67,
+  "i": 6,
+  "u": 0.63,
+  "power": 0.77,
+  "damping": 2.18,
+  "midi": 74,
+  "voice": "harp",
+  "pan": 0.13
+ },
+ {
+  "time": 23.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.19240000000000002,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 23.959999999999997,
+  "midi": 57,
+  "voice": "harp",
+  "power": 0.39,
+  "pan": -0.31,
+  "len": 1.25
+ },
+ {
+  "time": 24,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.33280000000000004,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 24.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.3224,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 24.019,
+  "midi": 35,
+  "voice": "bass",
+  "power": 0.55,
+  "pan": -0.39,
+  "len": 2.43
+ },
+ {
+  "time": 24.058999999999997,
+  "midi": 42,
+  "voice": "air",
+  "power": 0.29,
+  "pan": -0.13,
+  "len": 2.43
+ },
+ {
+  "time": 24.09,
+  "i": 5,
+  "u": 0.37,
+  "power": 0.77,
+  "damping": 2.125,
+  "midi": 71,
+  "voice": "harp",
+  "pan": -0.13
+ },
+ {
+  "time": 24.098999999999997,
+  "midi": 62,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.13,
+  "len": 2.43
+ },
+ {
+  "time": 24.139,
+  "midi": 69,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.39,
+  "len": 2.43
+ },
+ {
+  "time": 24.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.19240000000000002,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 24.45,
+  "midi": 35,
+  "voice": "harp",
+  "power": 0.39,
+  "pan": -0.31,
+  "len": 1.25
+ },
+ {
+  "time": 24.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.33280000000000004,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 24.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.2756,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 24.5,
+  "i": 2,
+  "u": 0.3,
+  "power": 0.77,
+  "damping": 1.9600000000000002,
+  "midi": 62,
+  "voice": "harp",
+  "pan": -0.2
+ },
+ {
+  "time": 24.72,
+  "i": 4,
+  "u": 0.39,
+  "power": 0.77,
+  "damping": 2.0700000000000003,
+  "midi": 69,
+  "voice": "harp",
+  "pan": -0.10999999999999999
+ },
+ {
+  "time": 24.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.19240000000000002,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 24.939999999999998,
+  "midi": 47,
+  "voice": "harp",
+  "power": 0.39,
+  "pan": -0.31,
+  "len": 1.25
+ },
+ {
+  "time": 24.96,
+  "i": 7,
+  "u": 0.53,
+  "power": 0.77,
+  "damping": 2.2350000000000003,
+  "midi": 76,
+  "voice": "harp",
+  "pan": 0.030000000000000027
+ },
+ {
+  "time": 25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.33280000000000004,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 25.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.3224,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 25.198999999999998,
+  "midi": 54,
+  "voice": "bass",
+  "power": 0.34,
+  "pan": 0.07,
+  "len": 0.75
+ },
+ {
+  "time": 25.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.19240000000000002,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 25.257,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.1508,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 25.4,
+  "i": 8,
+  "u": 0.3,
+  "power": 0.77,
+  "damping": 2.29,
+  "midi": 78,
+  "voice": "harp",
+  "pan": -0.2
+ },
+ {
+  "time": 25.43,
+  "midi": 42,
+  "voice": "harp",
+  "power": 0.39,
+  "pan": -0.31,
+  "len": 1.25
+ },
+ {
+  "time": 25.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.33280000000000004,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 25.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.2756,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 25.67,
+  "i": 6,
+  "u": 0.7,
+  "power": 0.77,
+  "damping": 2.18,
+  "midi": 74,
+  "voice": "harp",
+  "pan": 0.19999999999999996
+ },
+ {
+  "time": 25.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.19240000000000002,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 25.91,
+  "i": 4,
+  "u": 0.43,
+  "power": 0.77,
+  "damping": 2.0700000000000003,
+  "midi": 69,
+  "voice": "harp",
+  "pan": -0.07
+ },
+ {
+  "time": 25.919999999999998,
+  "midi": 54,
+  "voice": "harp",
+  "power": 0.39,
+  "pan": -0.31,
+  "len": 1.25
+ },
+ {
+  "time": 26,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.33280000000000004,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 26.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.3224,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 26.019,
+  "midi": 31,
+  "voice": "bass",
+  "power": 0.55,
+  "pan": -0.39,
+  "len": 2.43
+ },
+ {
+  "time": 26.058999999999997,
+  "midi": 38,
+  "voice": "air",
+  "power": 0.29,
+  "pan": -0.13,
+  "len": 2.43
+ },
+ {
+  "time": 26.098999999999997,
+  "midi": 59,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.13,
+  "len": 2.43
+ },
+ {
+  "time": 26.139,
+  "midi": 66,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.39,
+  "len": 2.43
+ },
+ {
+  "time": 26.21,
+  "i": 3,
+  "u": 0.47,
+  "power": 0.77,
+  "damping": 2.015,
+  "midi": 66,
+  "voice": "harp",
+  "pan": -0.030000000000000027
+ },
+ {
+  "time": 26.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.19240000000000002,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 26.409999999999997,
+  "midi": 31,
+  "voice": "harp",
+  "power": 0.39,
+  "pan": -0.31,
+  "len": 1.25
+ },
+ {
+  "time": 26.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.33280000000000004,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 26.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.2756,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 26.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.19240000000000002,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 26.9,
+  "midi": 43,
+  "voice": "harp",
+  "power": 0.39,
+  "pan": -0.31,
+  "len": 1.25
+ },
+ {
+  "time": 27,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.33280000000000004,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 27.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.3224,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 27.13,
+  "i": 2,
+  "u": 0.45,
+  "power": 0.77,
+  "damping": 1.9600000000000002,
+  "midi": 62,
+  "voice": "harp",
+  "pan": -0.04999999999999999
+ },
+ {
+  "time": 27.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.19240000000000002,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 27.257,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.1508,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 27.39,
+  "midi": 38,
+  "voice": "harp",
+  "power": 0.39,
+  "pan": -0.31,
+  "len": 1.25
+ },
+ {
+  "time": 27.46,
+  "i": 4,
+  "u": 0.44,
+  "power": 0.77,
+  "damping": 2.0700000000000003,
+  "midi": 69,
+  "voice": "harp",
+  "pan": -0.06
+ },
+ {
+  "time": 27.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.33280000000000004,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 27.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.2756,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 27.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.19240000000000002,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 27.79,
+  "i": 5,
+  "u": 0.61,
+  "power": 0.77,
+  "damping": 2.125,
+  "midi": 71,
+  "voice": "harp",
+  "pan": 0.10999999999999999
+ },
+ {
+  "time": 27.88,
+  "midi": 50,
+  "voice": "harp",
+  "power": 0.39,
+  "pan": -0.31,
+  "len": 1.25
+ },
+ {
+  "time": 28,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.33280000000000004,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 28.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.3224,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 28.019,
+  "midi": 33,
+  "voice": "bass",
+  "power": 0.55,
+  "pan": -0.39,
+  "len": 2.43
+ },
+ {
+  "time": 28.058999999999997,
+  "midi": 40,
+  "voice": "air",
+  "power": 0.29,
+  "pan": -0.13,
+  "len": 2.43
+ },
+ {
+  "time": 28.09,
+  "midi": 62,
+  "voice": "flute",
+  "power": 0.75,
+  "pan": 0.2,
+  "len": 1.51
+ },
+ {
+  "time": 28.098999999999997,
+  "midi": 62,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.13,
+  "len": 2.43
+ },
+ {
+  "time": 28.139,
+  "midi": 71,
+  "voice": "air",
+  "power": 0.29,
+  "pan": 0.39,
+  "len": 2.43
+ },
+ {
+  "time": 28.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.19240000000000002,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 28.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.33280000000000004,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 28.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.2756,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 28.54,
+  "midi": 69,
+  "voice": "flute",
+  "power": 0.75,
+  "pan": 0.2,
+  "len": 1.51
+ },
+ {
+  "time": 28.75,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.19240000000000002,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 29,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.33280000000000004,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 29.007,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.3224,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 29.01,
+  "midi": 71,
+  "voice": "flute",
+  "power": 0.75,
+  "pan": 0.2,
+  "len": 1.51
+ },
+ {
+  "time": 29.25,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.19240000000000002,
+  "pan": -0.36,
+  "len": 0.096
+ },
+ {
+  "time": 29.257,
+  "midi": 34,
+  "voice": "kick",
+  "power": 0.1508,
+  "pan": 0,
+  "len": 0.34
+ },
+ {
+  "time": 29.5,
+  "midi": 61,
+  "voice": "chain",
+  "power": 0.33280000000000004,
+  "pan": 0.29,
+  "len": 0.096
+ },
+ {
+  "time": 29.5,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.2756,
+  "pan": 0.27,
+  "len": 0.134
+ },
+ {
+  "time": 29.67,
+  "midi": 45,
+  "voice": "air",
+  "power": 0.5,
+  "pan": 0.27,
+  "len": 1.48
+ },
+ {
+  "time": 30.23,
+  "midi": 47,
+  "voice": "brush",
+  "power": 0.39,
+  "pan": 0.22,
+  "len": 1.08
+ },
+ {
+  "time": 31.382,
+  "midi": 47,
+  "voice": "tick",
+  "power": 0.26,
+  "pan": 0.31,
+  "len": 0.23
+ },
+ {
+  "time": 32.232,
+  "midi": 81,
+  "voice": "spring",
+  "power": 0.48,
+  "pan": 0.18,
+  "len": 1.53
+ },
+ {
+  "time": 32.878,
+  "midi": 79,
+  "voice": "key",
+  "power": 0.27,
+  "pan": 0.18,
+  "len": 0.8
+ },
+ {
+  "time": 33.09,
+  "midi": 62,
+  "voice": "pull",
+  "power": 0.56,
+  "pan": 0.22,
+  "len": 0.96
+ },
+ {
+  "time": 33.61,
+  "midi": 69,
+  "voice": "brush",
+  "power": 0.4,
+  "pan": 0.32,
+  "len": 0.87
+ },
+ {
+  "time": 33.86,
+  "midi": 48,
+  "voice": "pull",
+  "power": 0.36,
+  "pan": -0.4,
+  "len": 0.67
+ },
+ {
+  "time": 34.48,
+  "midi": 74,
+  "voice": "tick",
+  "power": 0.65,
+  "pan": 0.18,
+  "len": 0.22
+ },
+ {
+  "time": 34.739000000000004,
+  "midi": 55,
+  "voice": "pull",
+  "power": 0.36,
+  "pan": -0.09000000000000002,
+  "len": 0.67
+ },
+ {
+  "time": 35.359,
+  "midi": 79,
+  "voice": "tick",
+  "power": 0.65,
+  "pan": 0.35,
+  "len": 0.22
+ },
+ {
+  "time": 35.681000000000004,
+  "midi": 62,
+  "voice": "pull",
+  "power": 0.36,
+  "pan": 0.21999999999999997,
+  "len": 0.67
+ },
+ {
+  "time": 36.301,
+  "midi": 84,
+  "voice": "tick",
+  "power": 0.65,
+  "pan": 0.52,
+  "len": 0.22
+ },
+ {
+  "time": 36.414,
+  "midi": 86,
+  "voice": "spring",
+  "power": 0.47,
+  "pan": 0.56,
+  "len": 1.12
+ },
+ {
+  "time": 37.687295550567065,
+  "midi": 62,
+  "voice": "line",
+  "power": 0.95,
+  "pan": -0.32,
+  "len": 2.62
+ },
+ {
+  "time": 37.687295550567065,
+  "midi": 38,
+  "voice": "bass",
+  "power": 0.55,
+  "pan": 0.04,
+  "len": 1.72
+ },
+ {
+  "time": 37.76529555056707,
+  "midi": 74,
+  "voice": "drop",
+  "power": 0.16,
+  "pan": 0.17,
+  "len": 1.03
+ },
+ {
+  "time": 38.44674005169144,
+  "midi": 69,
+  "voice": "line",
+  "power": 0.95,
+  "pan": 0,
+  "len": 2.62
+ },
+ {
+  "time": 38.44674005169144,
+  "midi": 45,
+  "voice": "bass",
+  "power": 0.55,
+  "pan": 0.04,
+  "len": 1.72
+ },
+ {
+  "time": 38.524740051691445,
+  "midi": 81,
+  "voice": "drop",
+  "power": 0.16,
+  "pan": 0.17,
+  "len": 1.03
+ },
+ {
+  "time": 39.173251679591324,
+  "midi": 71,
+  "voice": "line",
+  "power": 0.95,
+  "pan": 0.32,
+  "len": 2.62
+ },
+ {
+  "time": 39.173251679591324,
+  "midi": 47,
+  "voice": "bass",
+  "power": 0.55,
+  "pan": 0.04,
+  "len": 1.72
+ },
+ {
+  "time": 39.25125167959133,
+  "midi": 83,
+  "voice": "drop",
+  "power": 0.16,
+  "pan": 0.17,
+  "len": 1.03
+ },
+ {
+  "time": 43.38,
+  "midi": 74,
+  "voice": "bell",
+  "power": 1,
+  "pan": 0,
+  "len": 2.618
+ }
+]

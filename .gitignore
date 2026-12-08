@@ -1,0 +1,10 @@
+# Large media (not included in repo)
+*.mp4
+*.h264
+*.wav
+*.webm
+
+# Dependencies / cache
+node_modules/
+.DS_Store
+Thumbs.db

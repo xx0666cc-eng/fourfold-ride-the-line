@@ -1,0 +1,126 @@
+{
+  "files": [
+    {
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "color_space": "bt709",
+          "r_frame_rate": "60/1",
+          "avg_frame_rate": "60/1",
+          "time_base": "1/60000",
+          "start_time": "0.000000",
+          "duration": "46.000000",
+          "bit_rate": "19907464",
+          "nb_frames": "2760"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/48000",
+          "start_time": "0.000000",
+          "duration": "46.000000",
+          "bit_rate": "311255",
+          "nb_frames": "2158"
+        }
+      ],
+      "format": {
+        "duration": "46.000000",
+        "size": "116333740"
+      },
+      "pts_checked": 2760,
+      "pts_max_delta_seconds": 0,
+      "full_decode": true
+    },
+    {
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 3840,
+          "height": 2160,
+          "pix_fmt": "yuv420p",
+          "color_space": "bt709",
+          "r_frame_rate": "60/1",
+          "avg_frame_rate": "60/1",
+          "time_base": "1/60000",
+          "start_time": "0.000000",
+          "duration": "46.000000",
+          "bit_rate": "130139255",
+          "nb_frames": "2760"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/48000",
+          "start_time": "0.000000",
+          "duration": "46.000000",
+          "bit_rate": "311255",
+          "nb_frames": "2158"
+        }
+      ],
+      "format": {
+        "duration": "46.000000",
+        "size": "750158535"
+      },
+      "pts_checked": 2760,
+      "pts_max_delta_seconds": 0,
+      "full_decode": true
+    }
+  ],
+  "extracted": [
+    {
+      "id": "01-Fourfold",
+      "frame": 0,
+      "seconds": 0
+    },
+    {
+      "id": "02-Rising-Ink",
+      "frame": 449,
+      "seconds": 7.483333333333333
+    },
+    {
+      "id": "03-Escapement",
+      "frame": 709,
+      "seconds": 11.816666666666666
+    },
+    {
+      "id": "04-Tide",
+      "frame": 1090,
+      "seconds": 18.166666666666668
+    },
+    {
+      "id": "05-Strings",
+      "frame": 1352,
+      "seconds": 22.533333333333335
+    },
+    {
+      "id": "06-Unhook",
+      "frame": 2006,
+      "seconds": 33.43333333333333
+    },
+    {
+      "id": "07-Ride-the-Line",
+      "frame": 2332,
+      "seconds": 38.86666666666667
+    },
+    {
+      "id": "08-Bell",
+      "frame": 2603,
+      "seconds": 43.38333333333333
+    }
+  ]
+}

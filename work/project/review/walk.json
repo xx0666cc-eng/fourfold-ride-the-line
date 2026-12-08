@@ -1,0 +1,915 @@
+{
+  "report": [
+    {
+      "label": "freeze",
+      "mode": "home",
+      "index": -1,
+      "visited": 0,
+      "rt": 2.2542000000000018,
+      "film": 0,
+      "paused": true,
+      "elapsed": 0,
+      "expand": 0,
+      "cuts": [
+        0.254,
+        0.462,
+        0.705
+      ],
+      "cam": [
+        0,
+        0,
+        1
+      ],
+      "debug": false,
+      "hidden": false,
+      "sound": false,
+      "plucks": 0,
+      "spray": 0,
+      "drawn": null,
+      "triangles": 270654,
+      "view": [
+        1280,
+        720
+      ],
+      "fps": 0,
+      "pose": 2.2542000000000018,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "label": "seams",
+      "mode": "home",
+      "index": -1,
+      "visited": 0,
+      "rt": 2.2542000000000018,
+      "film": 0,
+      "paused": true,
+      "elapsed": 0,
+      "expand": 0,
+      "cuts": [
+        0.3180000066757202,
+        0.5480000019073487,
+        0.9199999809265137
+      ],
+      "cam": [
+        0,
+        0,
+        1
+      ],
+      "debug": false,
+      "hidden": false,
+      "sound": true,
+      "plucks": 0,
+      "spray": 0,
+      "drawn": null,
+      "triangles": 270710,
+      "view": [
+        1280,
+        720
+      ],
+      "fps": 0,
+      "pose": 2.2542000000000018,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "label": "back",
+      "mode": "home",
+      "index": -1,
+      "visited": 0,
+      "rt": 2.2542000000000018,
+      "film": 0,
+      "paused": true,
+      "elapsed": 0,
+      "expand": 0,
+      "cuts": [
+        0.3180000066757202,
+        0.5480000019073487,
+        0.9199999809265137
+      ],
+      "cam": [
+        3.045699949264527,
+        -0.20459991327921548,
+        1
+      ],
+      "debug": false,
+      "hidden": false,
+      "sound": true,
+      "plucks": 0,
+      "spray": 0,
+      "drawn": null,
+      "triangles": 272734,
+      "view": [
+        1280,
+        720
+      ],
+      "fps": 0,
+      "pose": 2.2542000000000018,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "label": "enter",
+      "mode": "world",
+      "index": 2,
+      "visited": 4,
+      "rt": 3.211699999999995,
+      "film": 0,
+      "paused": false,
+      "elapsed": 0.21819999999999987,
+      "expand": 0,
+      "cuts": [
+        0.254,
+        0.462,
+        0.705
+      ],
+      "cam": [
+        0,
+        0,
+        1
+      ],
+      "debug": false,
+      "hidden": false,
+      "sound": true,
+      "plucks": 0,
+      "spray": 0,
+      "drawn": null,
+      "triangles": 125146,
+      "view": [
+        1280,
+        720
+      ],
+      "fps": 0,
+      "pose": 16.6482,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "label": "water",
+      "mode": "world",
+      "index": 2,
+      "visited": 4,
+      "rt": 3.3570999999999938,
+      "film": 0,
+      "paused": false,
+      "elapsed": 0.3636000000000005,
+      "expand": 0,
+      "cuts": [
+        0.254,
+        0.462,
+        0.705
+      ],
+      "cam": [
+        0,
+        0,
+        1
+      ],
+      "debug": false,
+      "hidden": false,
+      "sound": true,
+      "plucks": 0,
+      "spray": 2,
+      "drawn": null,
+      "triangles": 126666,
+      "view": [
+        1280,
+        720
+      ],
+      "fps": 0,
+      "pose": 16.7936,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "label": "enter",
+      "mode": "world",
+      "index": 0,
+      "visited": 5,
+      "rt": 5.247899999999975,
+      "film": 0,
+      "paused": false,
+      "elapsed": 0.23050000000000004,
+      "expand": 0,
+      "cuts": [
+        0.254,
+        0.462,
+        0.705
+      ],
+      "cam": [
+        0,
+        0,
+        1
+      ],
+      "debug": false,
+      "hidden": false,
+      "sound": true,
+      "plucks": 0,
+      "spray": 0,
+      "drawn": null,
+      "triangles": 114222,
+      "view": [
+        1280,
+        720
+      ],
+      "fps": 0,
+      "pose": 4.6205,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "label": "arch",
+      "mode": "world",
+      "index": 0,
+      "visited": 5,
+      "rt": 6.508199999999957,
+      "film": 0,
+      "paused": false,
+      "elapsed": 1.157400000000001,
+      "expand": 0,
+      "cuts": [
+        0.254,
+        0.462,
+        0.705
+      ],
+      "cam": [
+        0,
+        0,
+        1
+      ],
+      "debug": false,
+      "hidden": false,
+      "sound": true,
+      "plucks": 0,
+      "spray": 0,
+      "drawn": {
+        "height": 1.0597068572998047,
+        "skew": -0.11875000000000015
+      },
+      "triangles": 128670,
+      "view": [
+        1280,
+        720
+      ],
+      "fps": 0,
+      "pose": 6.887400000000001,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "label": "enter",
+      "mode": "world",
+      "index": 3,
+      "visited": 13,
+      "rt": 8.417099999999948,
+      "film": 0,
+      "paused": false,
+      "elapsed": 0.24239999999999964,
+      "expand": 0,
+      "cuts": [
+        0.254,
+        0.462,
+        0.705
+      ],
+      "cam": [
+        0,
+        0,
+        1
+      ],
+      "debug": false,
+      "hidden": false,
+      "sound": true,
+      "plucks": 0,
+      "spray": 0,
+      "drawn": null,
+      "triangles": 112670,
+      "view": [
+        1280,
+        720
+      ],
+      "fps": 0,
+      "pose": 22.2324,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "label": "strings",
+      "mode": "world",
+      "index": 3,
+      "visited": 13,
+      "rt": 9.138099999999948,
+      "film": 0,
+      "paused": false,
+      "elapsed": 0.9633999999999997,
+      "expand": 0,
+      "cuts": [
+        0.254,
+        0.462,
+        0.705
+      ],
+      "cam": [
+        0,
+        0,
+        1
+      ],
+      "debug": false,
+      "hidden": false,
+      "sound": true,
+      "plucks": 10,
+      "spray": 0,
+      "drawn": null,
+      "triangles": 117410,
+      "view": [
+        1280,
+        720
+      ],
+      "fps": 0,
+      "pose": 22.9534,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "label": "enter",
+      "mode": "world",
+      "index": 1,
+      "visited": 15,
+      "rt": 11.028799999999965,
+      "film": 0,
+      "paused": false,
+      "elapsed": 0.2302999999999993,
+      "expand": 0,
+      "cuts": [
+        0.254,
+        0.462,
+        0.705
+      ],
+      "cam": [
+        0,
+        0,
+        1
+      ],
+      "debug": false,
+      "hidden": false,
+      "sound": true,
+      "plucks": 0,
+      "spray": 0,
+      "drawn": null,
+      "triangles": 109386,
+      "view": [
+        1280,
+        720
+      ],
+      "fps": 0,
+      "pose": 10.6503,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "label": "open",
+      "mode": "world",
+      "index": 1,
+      "visited": 15,
+      "rt": 11.725699999999986,
+      "film": 0,
+      "paused": false,
+      "elapsed": 0.9272000000000007,
+      "expand": 0.983126939800978,
+      "cuts": [
+        0.254,
+        0.462,
+        0.705
+      ],
+      "cam": [
+        0,
+        0,
+        1
+      ],
+      "debug": false,
+      "hidden": false,
+      "sound": true,
+      "plucks": 0,
+      "spray": 0,
+      "drawn": null,
+      "triangles": 109386,
+      "view": [
+        1280,
+        720
+      ],
+      "fps": 0,
+      "pose": 11.3472,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "label": "close",
+      "mode": "world",
+      "index": 1,
+      "visited": 15,
+      "rt": 12.404399999999999,
+      "film": 0,
+      "paused": false,
+      "elapsed": 1.6059000000000005,
+      "expand": 0.02135966219893922,
+      "cuts": [
+        0.254,
+        0.462,
+        0.705
+      ],
+      "cam": [
+        0,
+        0,
+        1
+      ],
+      "debug": false,
+      "hidden": false,
+      "sound": true,
+      "plucks": 0,
+      "spray": 0,
+      "drawn": null,
+      "triangles": 109386,
+      "view": [
+        1280,
+        720
+      ],
+      "fps": 0,
+      "pose": 12.0259,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "label": "enter",
+      "mode": "world",
+      "index": 1,
+      "visited": 15,
+      "rt": 14.33750000000004,
+      "film": 0,
+      "paused": false,
+      "elapsed": 0.23029999999999942,
+      "expand": 0,
+      "cuts": [
+        0.254,
+        0.462,
+        0.705
+      ],
+      "cam": [
+        0,
+        0,
+        1
+      ],
+      "debug": false,
+      "hidden": false,
+      "sound": true,
+      "plucks": 0,
+      "spray": 0,
+      "drawn": null,
+      "triangles": 109386,
+      "view": [
+        1280,
+        720
+      ],
+      "fps": 0,
+      "pose": 10.6503,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "label": "open",
+      "mode": "world",
+      "index": 1,
+      "visited": 15,
+      "rt": 15.034200000000048,
+      "film": 0,
+      "paused": false,
+      "elapsed": 0.9270000000000009,
+      "expand": 0.9831369088334161,
+      "cuts": [
+        0.254,
+        0.462,
+        0.705
+      ],
+      "cam": [
+        0,
+        0,
+        1
+      ],
+      "debug": false,
+      "hidden": false,
+      "sound": true,
+      "plucks": 0,
+      "spray": 0,
+      "drawn": null,
+      "triangles": 109386,
+      "view": [
+        1280,
+        720
+      ],
+      "fps": 0,
+      "pose": 11.347000000000001,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "label": "close",
+      "mode": "world",
+      "index": 1,
+      "visited": 15,
+      "rt": 15.713000000000054,
+      "film": 0,
+      "paused": false,
+      "elapsed": 1.605799999999997,
+      "expand": 0.022952320891399487,
+      "cuts": [
+        0.254,
+        0.462,
+        0.705
+      ],
+      "cam": [
+        0,
+        0,
+        1
+      ],
+      "debug": false,
+      "hidden": false,
+      "sound": true,
+      "plucks": 0,
+      "spray": 0,
+      "drawn": null,
+      "triangles": 109386,
+      "view": [
+        1280,
+        720
+      ],
+      "fps": 0,
+      "pose": 12.025799999999997,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "label": "enter",
+      "mode": "world",
+      "index": 3,
+      "visited": 15,
+      "rt": 17.633800000000168,
+      "film": 0,
+      "paused": false,
+      "elapsed": 0.24839999999999796,
+      "expand": 0,
+      "cuts": [
+        0.254,
+        0.462,
+        0.705
+      ],
+      "cam": [
+        0,
+        0,
+        1
+      ],
+      "debug": false,
+      "hidden": false,
+      "sound": true,
+      "plucks": 0,
+      "spray": 0,
+      "drawn": null,
+      "triangles": 112094,
+      "view": [
+        1280,
+        720
+      ],
+      "fps": 0,
+      "pose": 22.238399999999995,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "label": "strings",
+      "mode": "world",
+      "index": 3,
+      "visited": 15,
+      "rt": 18.324700000000195,
+      "film": 0,
+      "paused": false,
+      "elapsed": 0.9392999999999995,
+      "expand": 0,
+      "cuts": [
+        0.254,
+        0.462,
+        0.705
+      ],
+      "cam": [
+        0,
+        0,
+        1
+      ],
+      "debug": false,
+      "hidden": false,
+      "sound": true,
+      "plucks": 9,
+      "spray": 0,
+      "drawn": null,
+      "triangles": 116874,
+      "view": [
+        1280,
+        720
+      ],
+      "fps": 0,
+      "pose": 22.929299999999998,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "label": "enter",
+      "mode": "world",
+      "index": 0,
+      "visited": 15,
+      "rt": 20.21540000000031,
+      "film": 0,
+      "paused": false,
+      "elapsed": 0.22420000000000084,
+      "expand": 0,
+      "cuts": [
+        0.254,
+        0.462,
+        0.705
+      ],
+      "cam": [
+        0,
+        0,
+        1
+      ],
+      "debug": false,
+      "hidden": false,
+      "sound": true,
+      "plucks": 0,
+      "spray": 0,
+      "drawn": null,
+      "triangles": 114222,
+      "view": [
+        1280,
+        720
+      ],
+      "fps": 0,
+      "pose": 4.6142,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "label": "arch",
+      "mode": "world",
+      "index": 0,
+      "visited": 15,
+      "rt": 21.469700000000376,
+      "film": 0,
+      "paused": false,
+      "elapsed": 1.1512999999999993,
+      "expand": 0,
+      "cuts": [
+        0.254,
+        0.462,
+        0.705
+      ],
+      "cam": [
+        0,
+        0,
+        1
+      ],
+      "debug": false,
+      "hidden": false,
+      "sound": true,
+      "plucks": 0,
+      "spray": 0,
+      "drawn": {
+        "height": 1.0597068572998047,
+        "skew": -0.11875000000000015
+      },
+      "triangles": 128670,
+      "view": [
+        1280,
+        720
+      ],
+      "fps": 0,
+      "pose": 6.8812999999999995,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "label": "enter",
+      "mode": "world",
+      "index": 2,
+      "visited": 15,
+      "rt": 23.35430000000052,
+      "film": 0,
+      "paused": false,
+      "elapsed": 0.22409999999999866,
+      "expand": 0,
+      "cuts": [
+        0.254,
+        0.462,
+        0.705
+      ],
+      "cam": [
+        0,
+        0,
+        1
+      ],
+      "debug": false,
+      "hidden": false,
+      "sound": true,
+      "plucks": 0,
+      "spray": 0,
+      "drawn": null,
+      "triangles": 125146,
+      "view": [
+        1280,
+        720
+      ],
+      "fps": 0,
+      "pose": 16.6541,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "label": "water",
+      "mode": "world",
+      "index": 2,
+      "visited": 15,
+      "rt": 23.51190000000054,
+      "film": 0,
+      "paused": false,
+      "elapsed": 0.3817000000000008,
+      "expand": 0,
+      "cuts": [
+        0.254,
+        0.462,
+        0.705
+      ],
+      "cam": [
+        0,
+        0,
+        1
+      ],
+      "debug": false,
+      "hidden": false,
+      "sound": true,
+      "plucks": 0,
+      "spray": 3,
+      "drawn": null,
+      "triangles": 127400,
+      "view": [
+        1280,
+        720
+      ],
+      "fps": 0,
+      "pose": 16.811700000000002,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "label": "unlock",
+      "mode": "show",
+      "index": -1,
+      "visited": 15,
+      "rt": 24.608600000000628,
+      "film": 27.19820000000002,
+      "paused": false,
+      "elapsed": 0,
+      "expand": 0,
+      "cuts": [
+        0.254,
+        0.462,
+        0.705
+      ],
+      "cam": [
+        0,
+        0,
+        1
+      ],
+      "debug": false,
+      "hidden": false,
+      "sound": true,
+      "plucks": 0,
+      "spray": 0,
+      "drawn": null,
+      "triangles": 271726,
+      "view": [
+        1280,
+        720
+      ],
+      "fps": 0,
+      "pose": 27.19820000000002,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "label": "replay",
+      "mode": "show",
+      "index": -1,
+      "visited": 15,
+      "rt": 24.608600000000628,
+      "film": 0.412100000000002,
+      "paused": false,
+      "elapsed": 0,
+      "expand": 0,
+      "cuts": [
+        0.254,
+        0.462,
+        0.705
+      ],
+      "cam": [
+        0,
+        0,
+        1
+      ],
+      "debug": false,
+      "hidden": false,
+      "sound": true,
+      "plucks": 0,
+      "spray": 0,
+      "drawn": null,
+      "triangles": 270982,
+      "view": [
+        1280,
+        720
+      ],
+      "fps": 0,
+      "pose": 0.412100000000002,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "label": "resize",
+      "mode": "home",
+      "index": -1,
+      "visited": 15,
+      "rt": 24.693440000000606,
+      "film": 0.49030000000000057,
+      "paused": false,
+      "elapsed": 0,
+      "expand": 0,
+      "cuts": [
+        0.254,
+        0.462,
+        0.705
+      ],
+      "cam": [
+        0,
+        0,
+        1
+      ],
+      "debug": false,
+      "hidden": false,
+      "sound": true,
+      "plucks": 0,
+      "spray": 0,
+      "drawn": null,
+      "triangles": 270654,
+      "view": [
+        1008,
+        567
+      ],
+      "fps": 0,
+      "pose": 2.83,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "scene": -1,
+      "fps": 150.37593984957226,
+      "p95": 7
+    },
+    {
+      "scene": 0,
+      "fps": 161.4824619457313,
+      "p95": 7
+    },
+    {
+      "scene": 1,
+      "fps": 160.06297559701486,
+      "p95": 6.899999999906868
+    },
+    {
+      "scene": 2,
+      "fps": 161.2690019828156,
+      "p95": 6.899999999906868
+    },
+    {
+      "scene": 3,
+      "fps": 162.9491117938367,
+      "p95": 6.899999999906868
+    },
+    {
+      "mobile": {
+        "mode": "home",
+        "index": -1,
+        "visited": 0,
+        "rt": 2.536099999999813,
+        "film": 0,
+        "paused": false,
+        "elapsed": 0,
+        "expand": 0,
+        "cuts": [
+          0.2908750816938228,
+          0.462,
+          0.705
+        ],
+        "cam": [
+          0,
+          0,
+          0.5342913248512937
+        ],
+        "debug": false,
+        "hidden": false,
+        "sound": true,
+        "plucks": 0,
+        "spray": 0,
+        "drawn": null,
+        "triangles": 270422,
+        "view": [
+          1040,
+          585
+        ],
+        "fps": 0,
+        "pose": 2.536099999999813,
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      }
+    },
+    {
+      "touchStrings": 6
+    }
+  ],
+  "errors": []
+}

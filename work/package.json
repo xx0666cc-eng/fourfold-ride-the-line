@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "@playwright/cli": "^0.1.25",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.0-alpha-2026-11-18",
+    "three": "^0.180.0",
+    "ws": "^8.23.1"
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "fourfold-ride-the-line",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node tools/serve.cjs",
+    "build": "node build.cjs",
+    "score": "node tools/music.cjs",
+    "export": "node tools/export.cjs",
+    "check": "node tools/measure.cjs",
+    "walk": "node tools/walk.cjs",
+    "review": "node tools/rehearse.cjs"
+  },
+  "dependencies": {
+    "three": "0.180.0",
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.0-alpha-2026-11-18"
+  }
+}
